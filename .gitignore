@@ -1,0 +1,6 @@
+# 備份檔、匯出檔不進 Git
+*.json
+exports/
+*.zip
+.DS_Store
+Thumbs.db
